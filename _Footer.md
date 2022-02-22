@@ -1,1 +1,0 @@
-https://github.com/f-lab-edu/happy-delivery/wiki/checkstyle-%EC%97%90%EB%9F%AC%EB%AA%85-%EC%A0%95%EB%A6%AC
