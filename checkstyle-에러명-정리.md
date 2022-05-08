@@ -1,15 +1,12 @@
- ./gradlew checkStyleMain > main 점검<br>
- ./gradlew checkStyleMain > test 점검
+ ./gradlew checkStyleMain > main 점검 <br>
+ ./gradlew checkStyleTest > test 점검
 
 
 1. ‘CLASS_DEF’ should be separated from previous line.
     - 앞 문장과 한칸 띄워라
 
-2. Missing a Javadoc comment. <br>
-		/** <br> 
- 		* makeTotalAddress. <br>
-		 */ <br>
-		class와 함수에 주석 필요 /**…와 문장끝에 .이 붙어야함
+2. Missing a Javadoc comment. 
+    - class와 함수에 주석 필요함.
 
 3. Wrong lexicographical order for 
     - 알파뱃 순으로 정렬하라
